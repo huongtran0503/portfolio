@@ -1,27 +1,24 @@
-# Huan Tran Portfolio
+# Huong Tran — Portfolio
 
-Personal portfolio focused on product ownership, technology leadership, business processes, data and enterprise systems.
+Personal portfolio of **Huong Tran (Trần Thị Hương)** — focused on Product Ownership, Technology Leadership, Data Platforms, Multi-Platform Enterprise Applications, and AI Agent Systems.
 
 ## Stack
-- React + TypeScript + Vite
+- React 18 + TypeScript + Vite
 - Tailwind CSS
 - Framer Motion
 - Lucide React
 
 ## Local development
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 ## Production build
-\`\`\`bash
+```bash
 npm run build
 npm run preview
-\`\`\`
-
-## Before publishing
-Review career details, project ownership, delivery status and measurable outcomes. Case studies use cautious draft language where exact scope or results have not been confirmed.
+```
 
 ## Deployment
-Vercel can deploy this repository with default Vite settings. For GitHub Pages under a repository subpath, set Vite's \`base\` option to \`/portfolio/\` and configure a Pages workflow.
+Deploy directly on Vercel, Cloudflare Pages, or Netlify with standard Vite settings (`npm run build`, output directory `dist`). For GitHub Pages under a repository subpath, set Vite's `base` option to `/portfolio/`.
